@@ -1,5 +1,5 @@
 {
-  "name": "Monorepo",
+  "name": "monorepo",
   "private": true,
   "scripts": {
     "build": "turbo run build",
